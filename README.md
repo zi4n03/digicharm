@@ -1,4 +1,4 @@
-# digicharm (kitty)
+# digicharm ᓚᘏᗢ
 
 a 3d printed bag charm with a round 1.43" touch screen, 3 tamagotchi-style buttons and a rechargeable battery.
 clock, iphone notifications, sudoku and photos.
